@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="950" height="1156"
+     viewBox="34 2 475 578">
+
+  <defs>
+    <clipPath id="shield">
+      <path d="M34 2H509V160C509 330 420 480 271.5 580C123 480 34 330 34 160Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#shield)">
+
+    <rect x="34" y="2" width="475" height="580"
+          fill="#333333"/>
+
+    <rect x="34" y="2" width="475" height="236"
+          fill="#f6f6f6"/>
+
+    <path d="M98 2H445L271.5 88Z
+             M271.5 153L443 238H100Z"
+          fill="#333333"/>
+
+    <path d="M34 35L205 120.5L34 206Z
+             M509 35L338 120.5L509 206Z"
+          fill="#0c6793"
+          stroke="#333333"
+          stroke-width="2.5"/>
+
+    <g fill="#f6f6f6">
+      <circle cx="271.5" cy="306" r="42"/>
+      <circle cx="271.5" cy="406" r="42"/>
+      <circle cx="271.5" cy="506" r="42"/>
+    </g>
+
+    <g fill="#333333">
+      <circle cx="271.5" cy="286" r="34"/>
+      <circle cx="271.5" cy="386" r="34"/>
+      <circle cx="271.5" cy="486" r="34"/>
+    </g>
+
+  </g>
+
+  <!-- Silver outer shield border -->
+  <path
+    d="M34 2H509V160C509 330 420 480 271.5 580C123 480 34 330 34 160Z"
+    fill="none"
+    stroke="#E8E8E8"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+</svg>
